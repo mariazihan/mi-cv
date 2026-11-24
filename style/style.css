@@ -39,7 +39,16 @@ body {
   object-fit: cover;
   border: 3px solid #b100a8;
   flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+
+.cv-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(177, 0, 168, 0.3);
+}
+
 
 .cv-intro h1 {
   margin: 0 0 0.25rem;
